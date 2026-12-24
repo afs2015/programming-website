@@ -104,6 +104,7 @@ REDIRECTS = {
     "welcome.html": "blog/welcome/",
     "pages/talks.html": "talks/",
     "pages/about.html": "",
+    "blog/llms-txt-is-it-useful/index.html": "blog/llms-txt/",
 }
 
 # Sitemap (pelican-sitemap plugin) — written to /sitemap.xml
