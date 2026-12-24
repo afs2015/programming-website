@@ -1,6 +1,7 @@
 Title: Hello World!
 Date: 2026-11-09
 Category: General
+Tags: Python
 Slug: welcome
 Summary: Why I built this site with Pelican, a Python static site generator, and the Boston Python community that helped me pick it.
 
