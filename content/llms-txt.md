@@ -12,7 +12,7 @@ If you aren't familiar with what an `llms.txt` file is, it's a proposal created 
 
 From Jeremy's website, the social proof of why you should adopt one is as follows:
 
-> "thousands of sites publish an `llms.txt` file, documentation platforms generate one automatically, and Chrome's Lighthouse audits sites for one as part of its agentic browsing checks. The AI labs themselves publish `llms.txt` files for their own developer docs: OpenAI, Anthropic, and Gemini. The Changes page describes what changed since v1, and why."
+> [...] thousands of sites publish an `llms.txt` file, documentation platforms generate one automatically, and Chrome's Lighthouse audits sites for one as part of its agentic browsing checks. The AI labs themselves publish `llms.txt` files for their own developer docs: OpenAI, Anthropic, and Gemini. The Changes page describes what changed since v1, and why."
 
 According to NerdyData [26,877 websites currently use](https://www.nerdydata.com/reports/llms.txt/b012b7e8-c50d-45e3-8719-0d72f097c3db) an `llms.txt` file as of Dec. 24, 2026. That's a small fraction of the millions of websites out there.
 
