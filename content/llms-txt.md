@@ -2,7 +2,9 @@ Title: llms.txt, is it useful?
 Date: 2026-11-10
 Tags: AI, Django
 Slug: llms-txt-is-it-useful
-Summary: llms.txt is it useful?
+Summary: Who llms.txt helps, and who it doesn't.
+
+*Who it helps, who it doesn't.*
 
 Recently I've been working on redesign for [my small business's website](https://bostonlindyhop.com/) Django website. As part of the redesign I asked my community of students for feedback on the first pass of the redesign. One student, gave some useful feedback about adding more photos and student testimonials. However, the last suggestion they also recommended adding a `llms.txt` file to the website.
 
