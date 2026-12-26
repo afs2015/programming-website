@@ -13,9 +13,11 @@ Summary: Andrew Selzer is a full-stack senior developer in Somerville, MA who ha
 Hi, I'm Andrew Selzer. I'm a full-stack senior developer in Somerville, MA, and I've been
 coding professionally for over a decade mainly working with Python and Django.
 
-I care a lot about open source and making it less intimidating to get started. I'm a maintainer of
+I care a lot about open source and making it less intimidating to get started.
+
+I'm also a maintainer of
 [django-danceschool](https://github.com/django-danceschool/django-danceschool), an open source
-platform for dance schools that handles class registration, payments, and scheduling, and powers
+platform for dance schools that handles class registration, payments, and scheduling. It also powers
 [Boston Lindy Hop](https://bostonlindyhop.com/), the dance business I run.
 
 When I'm not coding, I'm usually dancing, or playing
